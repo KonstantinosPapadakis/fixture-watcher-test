@@ -4,7 +4,7 @@
    "league": 159,
    "sport": "football",
    "date": "2026-12-02 14:00",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "Slavonija Pozega",
    "away": "HNK Hajduk Split"
   },
@@ -527,16 +527,6 @@
    "status": "Scheduled",
    "home": "Vikos",
    "away": "Lefkadas"
-  },
-  "f1:2026:Qatar Grand Prix:Race": {
-   "league": 0,
-   "sport": "f1",
-   "season": 2026,
-   "session": "Race",
-   "date": "2026-11-29 18:00",
-   "status": "",
-   "home": "Qatar Grand Prix",
-   "away": "Αγώνας"
   },
   "f1:2026:Abu Dhabi Grand Prix:Race": {
    "league": 0,
