@@ -12,7 +12,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Kifisia",
    "away": "AE Larissa"
   },
@@ -20,7 +20,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Atromitos Athinon",
    "away": "Nestos Chrisoupolis"
   },
@@ -28,7 +28,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Aris Salonica",
    "away": "Panserraikos"
   },
@@ -36,7 +36,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Olympiacos",
    "away": "Panathinaikos"
   },
@@ -44,7 +44,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Niki Volos",
    "away": "Marko"
   },
@@ -52,7 +52,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "OFI Crete",
    "away": "Volos NFC"
   },
@@ -60,7 +60,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Kalamata",
    "away": "PAOK"
   },
@@ -68,7 +68,7 @@
    "league": 87,
    "sport": "football",
    "date": "2026-12-02 19:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "AEK Athens",
    "away": "Asteras Tripolis"
   },
@@ -76,7 +76,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-02 20:30",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "Maccabi Haifa",
    "away": "Beitar Jerusalem"
   },
