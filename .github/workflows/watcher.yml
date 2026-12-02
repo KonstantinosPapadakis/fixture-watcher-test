@@ -1,0 +1,78 @@
+name: Fixture watcher
+
+on:
+  schedule:
+    # Γρήγορος έλεγχος κάθε 2 ώρες (ώρες UTC, λεπτό 27 για να αποφεύγεται η αιχμή της ώρας)
+    - cron: "27 */2 * * *"
+    # Πλήρης έλεγχος (αθλητικά + Formula 1 + Healthchecks) δύο φορές την ημέρα, περίπου 08:00 και 20:00 ώρα Ελλάδας
+    - cron: "47 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "quick ή full"
+        default: "quick"
+        type: choice
+        options: [quick, full]
+
+# Μία εκτέλεση τη φορά, ώστε να μη συγκρούονται οι εγγραφές στο state.json
+concurrency:
+  group: fixture-watcher
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install requests
+
+      - name: Επιλογή τρόπου λειτουργίας
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            M="${{ github.event.inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "47 5,17 * * *" ]; then
+            M="full"
+          else
+            M="quick"
+          fi
+          echo "mode=$M" >> "$GITHUB_OUTPUT"
+          echo "Τρόπος λειτουργίας: $M"
+
+      - name: Εκτέλεση
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          HEALTHCHECKS_URL: ${{ secrets.HEALTHCHECKS_URL }}
+        run: |
+          if [ "${{ steps.mode.outputs.mode }}" = "quick" ]; then
+            python fixture_watcher.py --quick
+          else
+            python fixture_watcher.py
+          fi
+
+      - name: Αποθήκευση state.json
+        if: always()
+        run: |
+          date -u +%F > heartbeat.txt
+          git config user.name "fixture-watcher"
+          git config user.email "fixture-watcher@users.noreply.github.com"
+          git add state.json heartbeat.txt 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Καμία αλλαγή"
+          else
+            git commit -m "Ενημέρωση state"
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push && break
+              sleep 5
+            done
+          fi
