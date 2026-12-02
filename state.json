@@ -1,0 +1,593 @@
+{
+ "matches": {
+  "football:4850878": {
+   "league": 159,
+   "sport": "football",
+   "date": "2026-12-02 14:00",
+   "status": "Scheduled",
+   "home": "Slavonija Pozega",
+   "away": "HNK Hajduk Split"
+  },
+  "football:4823792": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "Kifisia",
+   "away": "AE Larissa"
+  },
+  "football:4823793": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "Atromitos Athinon",
+   "away": "Nestos Chrisoupolis"
+  },
+  "football:4823794": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "Aris Salonica",
+   "away": "Panserraikos"
+  },
+  "football:4823795": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "Olympiacos",
+   "away": "Panathinaikos"
+  },
+  "football:4823797": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "Niki Volos",
+   "away": "Marko"
+  },
+  "football:4823798": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "OFI Crete",
+   "away": "Volos NFC"
+  },
+  "football:4823799": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "Kalamata",
+   "away": "PAOK"
+  },
+  "football:4886949": {
+   "league": 87,
+   "sport": "football",
+   "date": "2026-12-02 19:00",
+   "status": "Scheduled",
+   "home": "AEK Athens",
+   "away": "Asteras Tripolis"
+  },
+  "football:4739276": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-02 20:30",
+   "status": "Scheduled",
+   "home": "Maccabi Haifa",
+   "away": "Beitar Jerusalem"
+  },
+  "football:4732339": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-03 19:00",
+   "status": "Scheduled",
+   "home": "HNK Rijeka",
+   "away": "Dinamo Zagreb"
+  },
+  "football:4739275": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-03 19:45",
+   "status": "Scheduled",
+   "home": "Hapoel Beer Sheva",
+   "away": "Bnei Sakhnin"
+  },
+  "football:4739274": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-03 20:00",
+   "status": "Scheduled",
+   "home": "Hapoel Tel Aviv",
+   "away": "Maccabi Netanya"
+  },
+  "football:4776045": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-05 20:00",
+   "status": "Postponed",
+   "home": "Olympiacos",
+   "away": "AEK Athens"
+  },
+  "football:4739268": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-05 15:00",
+   "status": "Scheduled",
+   "home": "Maccabi Tel Aviv",
+   "away": "Ironi Tiberias"
+  },
+  "football:4731411": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-05 16:00",
+   "status": "Scheduled",
+   "home": "NK Rudes",
+   "away": "Istra 1961"
+  },
+  "football:4739267": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-05 17:30",
+   "status": "Scheduled",
+   "home": "Hapoel Petah Tikva",
+   "away": "Kiryat Shmona"
+  },
+  "football:4739269": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-05 18:00",
+   "status": "Scheduled",
+   "home": "Hapoel Ramat Gan",
+   "away": "Hapoel Jerusalem"
+  },
+  "football:4731407": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-05 19:00",
+   "status": "Scheduled",
+   "home": "NK Slaven Belupo",
+   "away": "HNK Hajduk Split"
+  },
+  "football:4739270": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-05 19:30",
+   "status": "Scheduled",
+   "home": "Hapoel Haifa",
+   "away": "Maccabi Haifa"
+  },
+  "football:4776046": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-06 15:00",
+   "status": "Scheduled",
+   "home": "Kalamata",
+   "away": "Levadiakos"
+  },
+  "football:4731409": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-06 16:00",
+   "status": "Scheduled",
+   "home": "NK Varaždin",
+   "away": "HNK Gorica"
+  },
+  "football:4776047": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-06 16:00",
+   "status": "Scheduled",
+   "home": "Asteras Tripolis",
+   "away": "Kifisia"
+  },
+  "football:4776043": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-06 17:30",
+   "status": "Scheduled",
+   "home": "Panathinaikos",
+   "away": "Aris Salonica"
+  },
+  "football:4776044": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-06 18:00",
+   "status": "Scheduled",
+   "home": "OFI Crete",
+   "away": "Iraklis"
+  },
+  "football:4731410": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-06 19:00",
+   "status": "Scheduled",
+   "home": "Dinamo Zagreb",
+   "away": "NK Osijek"
+  },
+  "football:4776041": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-06 19:30",
+   "status": "Scheduled",
+   "home": "PAOK",
+   "away": "Volos NFC"
+  },
+  "football:4739271": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-06 20:30",
+   "status": "Scheduled",
+   "home": "Beitar Jerusalem",
+   "away": "Hapoel Beer Sheva"
+  },
+  "football:4731408": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-07 19:00",
+   "status": "Scheduled",
+   "home": "HNK Rijeka",
+   "away": "NK Lokomotiva Zagreb"
+  },
+  "football:4776042": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-07 19:00",
+   "status": "Scheduled",
+   "home": "Panetolikos",
+   "away": "Atromitos Athinon"
+  },
+  "football:4739273": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-07 19:45",
+   "status": "Scheduled",
+   "home": "Maccabi Netanya",
+   "away": "Maccabi Petah Tikva"
+  },
+  "football:4739272": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-07 20:00",
+   "status": "Scheduled",
+   "home": "Bnei Sakhnin",
+   "away": "Hapoel Tel Aviv"
+  },
+  "football:4739265": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-11 14:00",
+   "status": "Scheduled",
+   "home": "Hapoel Petah Tikva",
+   "away": "Ironi Tiberias"
+  },
+  "football:4739261": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-12 15:00",
+   "status": "Scheduled",
+   "home": "Bnei Sakhnin",
+   "away": "Maccabi Netanya"
+  },
+  "football:4732271": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-12 16:00",
+   "status": "Scheduled",
+   "home": "HNK Gorica",
+   "away": "Istra 1961"
+  },
+  "football:4776038": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-12 17:00",
+   "status": "Scheduled",
+   "home": "Kalamata",
+   "away": "Panetolikos"
+  },
+  "football:4739263": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-12 17:30",
+   "status": "Scheduled",
+   "home": "Hapoel Ramat Gan",
+   "away": "Maccabi Haifa"
+  },
+  "football:4739266": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-12 18:00",
+   "status": "Scheduled",
+   "home": "Kiryat Shmona",
+   "away": "Maccabi Petah Tikva"
+  },
+  "football:4732275": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-12 19:00",
+   "status": "Scheduled",
+   "home": "NK Slaven Belupo",
+   "away": "NK Rudes"
+  },
+  "football:4739264": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-12 19:00",
+   "status": "Scheduled",
+   "home": "Maccabi Tel Aviv",
+   "away": "Hapoel Jerusalem"
+  },
+  "football:4776036": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-12 19:30",
+   "status": "Scheduled",
+   "home": "Levadiakos",
+   "away": "Asteras Tripolis"
+  },
+  "football:4776034": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-12 21:00",
+   "status": "Scheduled",
+   "home": "Iraklis",
+   "away": "Aris Salonica"
+  },
+  "football:4732274": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-13 16:00",
+   "status": "Scheduled",
+   "home": "HNK Hajduk Split",
+   "away": "HNK Rijeka"
+  },
+  "football:4776039": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-13 17:00",
+   "status": "Scheduled",
+   "home": "Atromitos Athinon",
+   "away": "Olympiacos"
+  },
+  "football:4732272": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-13 19:00",
+   "status": "Scheduled",
+   "home": "NK Osijek",
+   "away": "NK Varaždin"
+  },
+  "football:4776040": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-13 19:00",
+   "status": "Scheduled",
+   "home": "AEK Athens",
+   "away": "Volos NFC"
+  },
+  "football:4776035": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-13 19:30",
+   "status": "Scheduled",
+   "home": "PAOK",
+   "away": "Panathinaikos"
+  },
+  "football:4732273": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-14 19:00",
+   "status": "Scheduled",
+   "home": "NK Lokomotiva Zagreb",
+   "away": "Dinamo Zagreb"
+  },
+  "football:4776037": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-14 19:00",
+   "status": "Scheduled",
+   "home": "Kifisia",
+   "away": "OFI Crete"
+  },
+  "football:4739262": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-14 20:00",
+   "status": "Scheduled",
+   "home": "Hapoel Haifa",
+   "away": "Hapoel Beer Sheva"
+  },
+  "football:4739260": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-14 20:30",
+   "status": "Scheduled",
+   "home": "Beitar Jerusalem",
+   "away": "Hapoel Tel Aviv"
+  },
+  "football:4776089": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-16 19:00",
+   "status": "Scheduled",
+   "home": "Atromitos Athinon",
+   "away": "AEK Athens"
+  },
+  "basketball:4861530": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-05 16:00",
+   "status": "Scheduled",
+   "home": "PAOK",
+   "away": "ASP Promitheas Patras"
+  },
+  "basketball:4861527": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-05 17:00",
+   "status": "Scheduled",
+   "home": "AEK",
+   "away": "Kolossos Rhodes"
+  },
+  "basketball:4861528": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-05 17:00",
+   "status": "Scheduled",
+   "home": "Peristeri",
+   "away": "As Karditsas"
+  },
+  "basketball:4861529": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-05 17:00",
+   "status": "Scheduled",
+   "home": "Maroussi Honda",
+   "away": "Iraklis"
+  },
+  "basketball:4866157": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-05 17:30",
+   "status": "Scheduled",
+   "home": "Aris Bsa",
+   "away": "Vikos"
+  },
+  "basketball:4861532": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-06 14:00",
+   "status": "Scheduled",
+   "home": "Mykonos",
+   "away": "Panathinaikos"
+  },
+  "basketball:4866158": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-06 17:30",
+   "status": "Scheduled",
+   "home": "Lefkadas",
+   "away": "Olympiacos"
+  },
+  "basketball:4861540": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-12 16:00",
+   "status": "Scheduled",
+   "home": "Kolossos Rhodes",
+   "away": "Aris Bsa"
+  },
+  "basketball:4861537": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-12 17:00",
+   "status": "Scheduled",
+   "home": "ASP Promitheas Patras",
+   "away": "Mykonos"
+  },
+  "basketball:4861538": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-12 17:30",
+   "status": "Scheduled",
+   "home": "As Karditsas",
+   "away": "Maroussi Honda"
+  },
+  "basketball:4861539": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-12 17:30",
+   "status": "Scheduled",
+   "home": "Peristeri",
+   "away": "AEK"
+  },
+  "basketball:4861541": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-13 13:00",
+   "status": "Scheduled",
+   "home": "Olympiacos",
+   "away": "PAOK"
+  },
+  "basketball:4861542": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-13 16:00",
+   "status": "Scheduled",
+   "home": "Panathinaikos",
+   "away": "Iraklis"
+  },
+  "basketball:4866159": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-13 17:00",
+   "status": "Scheduled",
+   "home": "Vikos",
+   "away": "Lefkadas"
+  },
+  "f1:2026:Qatar Grand Prix:Race": {
+   "league": 0,
+   "sport": "f1",
+   "season": 2026,
+   "session": "Race",
+   "date": "2026-11-29 18:00",
+   "status": "",
+   "home": "Qatar Grand Prix",
+   "away": "Αγώνας"
+  },
+  "f1:2026:Abu Dhabi Grand Prix:Race": {
+   "league": 0,
+   "sport": "f1",
+   "season": 2026,
+   "session": "Race",
+   "date": "2026-12-06 15:00",
+   "status": "",
+   "home": "Abu Dhabi Grand Prix",
+   "away": "Αγώνας"
+  },
+  "f1:2026:Abu Dhabi Grand Prix:Qualifying": {
+   "league": 0,
+   "sport": "f1",
+   "season": 2026,
+   "session": "Qualifying",
+   "date": "2026-12-05 16:00",
+   "status": "",
+   "home": "Abu Dhabi Grand Prix",
+   "away": "Κατατακτήριες"
+  },
+  "f1:2026:Abu Dhabi Grand Prix:FirstPractice": {
+   "league": 0,
+   "sport": "f1",
+   "season": 2026,
+   "session": "FirstPractice",
+   "date": "2026-12-04 11:30",
+   "status": "",
+   "home": "Abu Dhabi Grand Prix",
+   "away": "Ελεύθερες δοκιμές 1"
+  },
+  "f1:2026:Abu Dhabi Grand Prix:SecondPractice": {
+   "league": 0,
+   "sport": "f1",
+   "season": 2026,
+   "session": "SecondPractice",
+   "date": "2026-12-04 15:00",
+   "status": "",
+   "home": "Abu Dhabi Grand Prix",
+   "away": "Ελεύθερες δοκιμές 2"
+  },
+  "f1:2026:Abu Dhabi Grand Prix:ThirdPractice": {
+   "league": 0,
+   "sport": "f1",
+   "season": 2026,
+   "session": "ThirdPractice",
+   "date": "2026-12-05 12:30",
+   "status": "",
+   "home": "Abu Dhabi Grand Prix",
+   "away": "Ελεύθερες δοκιμές 3"
+  }
+ },
+ "errors": {}
+}
