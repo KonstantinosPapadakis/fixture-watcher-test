@@ -92,7 +92,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-03 19:45",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Hapoel Beer Sheva",
    "away": "Bnei Sakhnin"
   },
@@ -100,7 +100,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-03 20:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Hapoel Tel Aviv",
    "away": "Maccabi Netanya"
   },
