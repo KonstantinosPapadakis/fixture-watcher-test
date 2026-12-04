@@ -577,6 +577,22 @@
    "status": "",
    "home": "Abu Dhabi Grand Prix",
    "away": "Ελεύθερες δοκιμές 3"
+  },
+  "football:4739254": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-18 14:00",
+   "status": "Scheduled",
+   "home": "Hapoel Jerusalem",
+   "away": "Hapoel Petah Tikva"
+  },
+  "football:4732269": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-18 19:00",
+   "status": "Scheduled",
+   "home": "Istra 1961",
+   "away": "NK Osijek"
   }
  },
  "errors": {}
