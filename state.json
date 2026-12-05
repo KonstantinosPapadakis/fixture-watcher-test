@@ -593,6 +593,126 @@
    "status": "Scheduled",
    "home": "Istra 1961",
    "away": "NK Osijek"
+  },
+  "football:4732270": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-19 13:30",
+   "status": "Scheduled",
+   "home": "NK Rudes",
+   "away": "HNK Gorica"
+  },
+  "football:4739257": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-19 15:00",
+   "status": "Scheduled",
+   "home": "Hapoel Tel Aviv",
+   "away": "Hapoel Haifa"
+  },
+  "football:4732267": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-19 16:00",
+   "status": "Scheduled",
+   "home": "NK Varaždin",
+   "away": "NK Lokomotiva Zagreb"
+  },
+  "football:4776031": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-19 17:00",
+   "status": "Scheduled",
+   "home": "Volos NFC",
+   "away": "Levadiakos"
+  },
+  "football:4739253": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-19 18:00",
+   "status": "Scheduled",
+   "home": "Ironi Tiberias",
+   "away": "Kiryat Shmona"
+  },
+  "football:4739259": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-19 18:00",
+   "status": "Scheduled",
+   "home": "Maccabi Petah Tikva",
+   "away": "Bnei Sakhnin"
+  },
+  "football:4732268": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-19 19:00",
+   "status": "Scheduled",
+   "home": "HNK Rijeka",
+   "away": "NK Slaven Belupo"
+  },
+  "football:4739258": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-19 19:30",
+   "status": "Scheduled",
+   "home": "Maccabi Netanya",
+   "away": "Beitar Jerusalem"
+  },
+  "football:4776033": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-19 19:30",
+   "status": "Scheduled",
+   "home": "Asteras Tripolis",
+   "away": "PAOK"
+  },
+  "football:4776030": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-19 20:00",
+   "status": "Scheduled",
+   "home": "Kifisia",
+   "away": "Atromitos Athinon"
+  },
+  "basketball:4861547": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-19 15:00",
+   "status": "Scheduled",
+   "home": "Aris Bsa",
+   "away": "ASP Promitheas Patras"
+  },
+  "basketball:4861549": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-19 16:00",
+   "status": "Scheduled",
+   "home": "Iraklis",
+   "away": "Kolossos Rhodes"
+  },
+  "basketball:4861550": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-19 16:00",
+   "status": "Scheduled",
+   "home": "Mykonos",
+   "away": "As Karditsas"
+  },
+  "basketball:4866160": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-19 16:00",
+   "status": "Scheduled",
+   "home": "Vikos",
+   "away": "Peristeri"
+  },
+  "basketball:4861548": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-19 17:30",
+   "status": "Scheduled",
+   "home": "Maroussi Honda",
+   "away": "PAOK"
   }
  },
  "errors": {}
