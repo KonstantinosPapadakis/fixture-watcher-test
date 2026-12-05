@@ -60,7 +60,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-05 17:30",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Hapoel Petah Tikva",
    "away": "Kiryat Shmona"
   },
@@ -68,7 +68,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-05 18:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Hapoel Ramat Gan",
    "away": "Hapoel Jerusalem"
   },
@@ -84,7 +84,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-05 19:30",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "Hapoel Haifa",
    "away": "Maccabi Haifa"
   },
@@ -251,7 +251,7 @@
   "football:4776036": {
    "league": 84,
    "sport": "football",
-   "date": "2026-12-12 19:30",
+   "date": "2026-12-12 18:30",
    "status": "Scheduled",
    "home": "Levadiakos",
    "away": "Asteras Tripolis"
@@ -364,7 +364,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-05 17:00",
-   "status": "Just Ended",
+   "status": "Final",
    "home": "Peristeri",
    "away": "As Karditsas"
   },
@@ -380,7 +380,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-05 17:30",
-   "status": "Q4",
+   "status": "Final",
    "home": "Aris Bsa",
    "away": "Vikos"
   },
