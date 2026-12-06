@@ -84,7 +84,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-06 15:00",
-   "status": "1st Half",
+   "status": "Ended",
    "home": "Kalamata",
    "away": "Levadiakos"
   },
@@ -92,7 +92,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-06 16:00",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "NK Varaždin",
    "away": "HNK Gorica"
   },
@@ -100,7 +100,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-06 16:00",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "Asteras Tripolis",
    "away": "Kifisia"
   },
@@ -380,7 +380,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-06 14:00",
-   "status": "Q3",
+   "status": "Final",
    "home": "Mykonos",
    "away": "Panathinaikos"
   },
