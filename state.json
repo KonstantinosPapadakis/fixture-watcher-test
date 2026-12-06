@@ -633,6 +633,70 @@
    "status": "Scheduled",
    "home": "Maroussi Honda",
    "away": "PAOK"
+  },
+  "football:4732266": {
+   "league": 158,
+   "sport": "football",
+   "date": "2026-12-20 16:00",
+   "status": "Scheduled",
+   "home": "Dinamo Zagreb",
+   "away": "HNK Hajduk Split"
+  },
+  "football:4776029": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-20 17:00",
+   "status": "Scheduled",
+   "home": "Olympiacos",
+   "away": "Panetolikos"
+  },
+  "football:4776027": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-20 17:30",
+   "status": "Scheduled",
+   "home": "Panathinaikos",
+   "away": "Iraklis"
+  },
+  "football:4776028": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-20 18:30",
+   "status": "Scheduled",
+   "home": "OFI Crete",
+   "away": "Kalamata"
+  },
+  "football:4776032": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-20 19:30",
+   "status": "Scheduled",
+   "home": "Aris Salonica",
+   "away": "AEK Athens"
+  },
+  "football:4739256": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-20 20:15",
+   "status": "Scheduled",
+   "home": "Hapoel Beer Sheva",
+   "away": "Hapoel Ramat Gan"
+  },
+  "basketball:4888961": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-20 13:00",
+   "status": "Scheduled",
+   "home": "AEK",
+   "away": "Olympiacos"
+  },
+  "basketball:4866161": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-20 18:00",
+   "status": "Scheduled",
+   "home": "Lefkadas",
+   "away": "Panathinaikos"
   }
  },
  "errors": {}
