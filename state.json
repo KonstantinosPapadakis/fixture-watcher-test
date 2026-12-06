@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4739275": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-03 19:45",
-   "status": "Ended",
-   "home": "Hapoel Beer Sheva",
-   "away": "Bnei Sakhnin"
-  },
-  "football:4739274": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-03 20:00",
-   "status": "Ended",
-   "home": "Hapoel Tel Aviv",
-   "away": "Maccabi Netanya"
-  },
   "football:4776045": {
    "league": 84,
    "sport": "football",
@@ -100,7 +84,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-06 17:30",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Panathinaikos",
    "away": "Aris Salonica"
   },
@@ -108,7 +92,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-06 18:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "OFI Crete",
    "away": "Iraklis"
   },
@@ -116,7 +100,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-06 19:00",
-   "status": "1st Half",
+   "status": "2nd Half",
    "home": "Dinamo Zagreb",
    "away": "NK Osijek"
   },
@@ -124,7 +108,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-06 19:30",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "PAOK",
    "away": "Volos NFC"
   },
@@ -380,7 +364,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-06 17:30",
-   "status": "Q4",
+   "status": "Final",
    "home": "Lefkadas",
    "away": "Olympiacos"
   },
