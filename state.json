@@ -100,7 +100,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-06 19:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Dinamo Zagreb",
    "away": "NK Osijek"
   },
@@ -108,7 +108,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-06 19:30",
-   "status": "Halftime",
+   "status": "2nd Half",
    "home": "PAOK",
    "away": "Volos NFC"
   },
@@ -116,7 +116,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-06 20:30",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "Beitar Jerusalem",
    "away": "Hapoel Beer Sheva"
   },
