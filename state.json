@@ -84,7 +84,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-06 15:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Kalamata",
    "away": "Levadiakos"
   },
@@ -380,7 +380,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-06 14:00",
-   "status": "Scheduled",
+   "status": "Q3",
    "home": "Mykonos",
    "away": "Panathinaikos"
   },
