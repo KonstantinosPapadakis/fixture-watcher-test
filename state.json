@@ -673,6 +673,14 @@
    "status": "Scheduled",
    "home": "Lefkadas",
    "away": "Panathinaikos"
+  },
+  "football:4739255": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-21 20:30",
+   "status": "Scheduled",
+   "home": "Maccabi Haifa",
+   "away": "Maccabi Tel Aviv"
   }
  },
  "errors": {}
