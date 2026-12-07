@@ -140,7 +140,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-07 19:45",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "Maccabi Netanya",
    "away": "Maccabi Petah Tikva"
   },
@@ -148,7 +148,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-07 20:00",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "Bnei Sakhnin",
    "away": "Hapoel Tel Aviv"
   },
