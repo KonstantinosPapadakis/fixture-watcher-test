@@ -124,7 +124,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-07 19:00",
-   "status": "1st Half",
+   "status": "2nd Half",
    "home": "HNK Rijeka",
    "away": "NK Lokomotiva Zagreb"
   },
@@ -132,7 +132,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-07 19:00",
-   "status": "1st Half",
+   "status": "2nd Half",
    "home": "Panetolikos",
    "away": "Atromitos Athinon"
   },
@@ -140,7 +140,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-07 19:45",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "Maccabi Netanya",
    "away": "Maccabi Petah Tikva"
   },
@@ -148,7 +148,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-07 20:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Bnei Sakhnin",
    "away": "Hapoel Tel Aviv"
   },
@@ -649,7 +649,7 @@
   "basketball:4866161": {
    "league": 85,
    "sport": "basketball",
-   "date": "2026-12-20 18:00",
+   "date": "2026-12-20 20:00",
    "status": "Scheduled",
    "home": "Lefkadas",
    "away": "Panathinaikos"
