@@ -124,7 +124,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-07 19:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "HNK Rijeka",
    "away": "NK Lokomotiva Zagreb"
   },
@@ -132,7 +132,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-07 19:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Panetolikos",
    "away": "Atromitos Athinon"
   },
