@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4776045": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-05 20:00",
-   "status": "Scheduled",
-   "home": "Olympiacos",
-   "away": "AEK Athens"
-  },
-  "football:4739270": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-05 19:30",
-   "status": "Ended",
-   "home": "Hapoel Haifa",
-   "away": "Maccabi Haifa"
-  },
   "football:4776046": {
    "league": 84,
    "sport": "football",
