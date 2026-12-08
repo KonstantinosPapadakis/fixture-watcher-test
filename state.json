@@ -444,16 +444,6 @@
    "home": "Abu Dhabi Grand Prix",
    "away": "Κατατακτήριες"
   },
-  "f1:2026:Abu Dhabi Grand Prix:ThirdPractice": {
-   "league": 0,
-   "sport": "f1",
-   "season": 2026,
-   "session": "ThirdPractice",
-   "date": "2026-12-05 12:30",
-   "status": "",
-   "home": "Abu Dhabi Grand Prix",
-   "away": "Ελεύθερες δοκιμές 3"
-  },
   "football:4739254": {
    "league": 42,
    "sport": "football",
