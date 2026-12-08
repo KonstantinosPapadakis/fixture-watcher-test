@@ -8,30 +8,6 @@
    "home": "Olympiacos",
    "away": "AEK Athens"
   },
-  "football:4739267": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-05 17:30",
-   "status": "Ended",
-   "home": "Hapoel Petah Tikva",
-   "away": "Kiryat Shmona"
-  },
-  "football:4739269": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-05 18:00",
-   "status": "Ended",
-   "home": "Hapoel Ramat Gan",
-   "away": "Hapoel Jerusalem"
-  },
-  "football:4731407": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-05 19:00",
-   "status": "Postponed",
-   "home": "NK Slaven Belupo",
-   "away": "HNK Hajduk Split"
-  },
   "football:4739270": {
    "league": 42,
    "sport": "football",
@@ -295,14 +271,6 @@
    "status": "Scheduled",
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
-  },
-  "basketball:4866157": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-05 17:30",
-   "status": "Final",
-   "home": "Aris Bsa",
-   "away": "Vikos"
   },
   "basketball:4861532": {
    "league": 85,
