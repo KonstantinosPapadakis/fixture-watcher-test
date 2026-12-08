@@ -8,14 +8,6 @@
    "home": "Olympiacos",
    "away": "AEK Athens"
   },
-  "football:4731411": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-05 16:00",
-   "status": "Postponed",
-   "home": "NK Rudes",
-   "away": "Istra 1961"
-  },
   "football:4739267": {
    "league": 42,
    "sport": "football",
@@ -304,38 +296,6 @@
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
   },
-  "basketball:4861530": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-05 16:00",
-   "status": "Final",
-   "home": "PAOK",
-   "away": "ASP Promitheas Patras"
-  },
-  "basketball:4861527": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-05 17:00",
-   "status": "Final",
-   "home": "AEK",
-   "away": "Kolossos Rhodes"
-  },
-  "basketball:4861528": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-05 17:00",
-   "status": "Final",
-   "home": "Peristeri",
-   "away": "As Karditsas"
-  },
-  "basketball:4861529": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-05 17:00",
-   "status": "Final",
-   "home": "Maroussi Honda",
-   "away": "Iraklis"
-  },
   "basketball:4866157": {
    "league": 85,
    "sport": "basketball",
@@ -425,16 +385,6 @@
    "status": "",
    "home": "Abu Dhabi Grand Prix",
    "away": "Αγώνας"
-  },
-  "f1:2026:Abu Dhabi Grand Prix:Qualifying": {
-   "league": 0,
-   "sport": "f1",
-   "season": 2026,
-   "session": "Qualifying",
-   "date": "2026-12-05 16:00",
-   "status": "",
-   "home": "Abu Dhabi Grand Prix",
-   "away": "Κατατακτήριες"
   },
   "football:4739254": {
    "league": 42,
