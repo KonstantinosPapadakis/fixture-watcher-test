@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4731410": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-06 19:00",
-   "status": "Ended",
-   "home": "Dinamo Zagreb",
-   "away": "NK Osijek"
-  },
-  "football:4776041": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-06 19:30",
-   "status": "Ended",
-   "home": "PAOK",
-   "away": "Volos NFC"
-  },
   "football:4739271": {
    "league": 42,
    "sport": "football",
