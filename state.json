@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4776043": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-06 17:30",
-   "status": "Ended",
-   "home": "Panathinaikos",
-   "away": "Aris Salonica"
-  },
-  "football:4776044": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-06 18:00",
-   "status": "Ended",
-   "home": "OFI Crete",
-   "away": "Iraklis"
-  },
   "football:4731410": {
    "league": 158,
    "sport": "football",
@@ -231,14 +215,6 @@
    "status": "Scheduled",
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
-  },
-  "basketball:4866158": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-06 17:30",
-   "status": "Final",
-   "home": "Lefkadas",
-   "away": "Olympiacos"
   },
   "basketball:4861540": {
    "league": 85,
