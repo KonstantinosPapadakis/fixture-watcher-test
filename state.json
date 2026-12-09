@@ -1,29 +1,5 @@
 {
  "matches": {
-  "football:4776046": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-06 15:00",
-   "status": "Ended",
-   "home": "Kalamata",
-   "away": "Levadiakos"
-  },
-  "football:4731409": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-06 16:00",
-   "status": "Ended",
-   "home": "NK Varaždin",
-   "away": "HNK Gorica"
-  },
-  "football:4776047": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-06 16:00",
-   "status": "Ended",
-   "home": "Asteras Tripolis",
-   "away": "Kifisia"
-  },
   "football:4776043": {
    "league": 84,
    "sport": "football",
@@ -256,14 +232,6 @@
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
   },
-  "basketball:4861532": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-06 14:00",
-   "status": "Final",
-   "home": "Mykonos",
-   "away": "Panathinaikos"
-  },
   "basketball:4866158": {
    "league": 85,
    "sport": "basketball",
@@ -327,16 +295,6 @@
    "status": "Scheduled",
    "home": "Vikos",
    "away": "Lefkadas"
-  },
-  "f1:2026:Abu Dhabi Grand Prix:Race": {
-   "league": 0,
-   "sport": "f1",
-   "season": 2026,
-   "session": "Race",
-   "date": "2026-12-06 15:00",
-   "status": "",
-   "home": "Abu Dhabi Grand Prix",
-   "away": "Αγώνας"
   },
   "football:4739254": {
    "league": 42,
