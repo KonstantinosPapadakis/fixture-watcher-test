@@ -1,13 +1,5 @@
 {
  "matches": {
-  "football:4739271": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-06 20:30",
-   "status": "Ended",
-   "home": "Beitar Jerusalem",
-   "away": "Hapoel Beer Sheva"
-  },
   "football:4731408": {
    "league": 158,
    "sport": "football",
