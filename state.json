@@ -577,6 +577,14 @@
    "status": "Scheduled",
    "home": "Aris Salonica",
    "away": "Niki Volos"
+  },
+  "football:4776045": {
+   "league": 84,
+   "sport": "football",
+   "date": "2026-12-23 20:00",
+   "status": "Scheduled",
+   "home": "Olympiacos",
+   "away": "AEK Athens"
   }
  },
  "errors": {}
