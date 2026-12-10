@@ -459,7 +459,7 @@
   "football:4905097": {
    "league": 87,
    "sport": "football",
-   "date": "2026-12-22 19:00",
+   "date": "2026-12-23 19:00",
    "status": "Scheduled",
    "home": "PAOK",
    "away": "AE Larissa"
@@ -467,7 +467,7 @@
   "football:4905098": {
    "league": 87,
    "sport": "football",
-   "date": "2026-12-22 19:00",
+   "date": "2026-12-23 17:00",
    "status": "Scheduled",
    "home": "Kifisia",
    "away": "Kalamata"
@@ -475,7 +475,7 @@
   "football:4905099": {
    "league": 87,
    "sport": "football",
-   "date": "2026-12-22 19:00",
+   "date": "2026-12-23 17:00",
    "status": "Scheduled",
    "home": "OFI Crete",
    "away": "Asteras Tripolis"
@@ -483,7 +483,7 @@
   "football:4905100": {
    "league": 87,
    "sport": "football",
-   "date": "2026-12-22 19:00",
+   "date": "2026-12-23 15:00",
    "status": "Scheduled",
    "home": "Aris Salonica",
    "away": "Niki Volos"
