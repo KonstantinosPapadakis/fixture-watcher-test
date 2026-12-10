@@ -1,29 +1,5 @@
 {
  "matches": {
-  "football:4731408": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-07 19:00",
-   "status": "Ended",
-   "home": "HNK Rijeka",
-   "away": "NK Lokomotiva Zagreb"
-  },
-  "football:4776042": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-07 19:00",
-   "status": "Ended",
-   "home": "Panetolikos",
-   "away": "Atromitos Athinon"
-  },
-  "football:4739273": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-07 19:45",
-   "status": "Ended",
-   "home": "Maccabi Netanya",
-   "away": "Maccabi Petah Tikva"
-  },
   "football:4739272": {
    "league": 42,
    "sport": "football",
