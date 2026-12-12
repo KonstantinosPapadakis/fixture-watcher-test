@@ -12,7 +12,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-12 15:00",
-   "status": "1st Half",
+   "status": "Ended",
    "home": "Bnei Sakhnin",
    "away": "Maccabi Netanya"
   },
@@ -20,7 +20,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-12 16:00",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "HNK Gorica",
    "away": "Istra 1961"
   },
@@ -28,7 +28,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-12 17:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Kalamata",
    "away": "Panetolikos"
   },
@@ -164,7 +164,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-12 16:00",
-   "status": "Scheduled",
+   "status": "Q4",
    "home": "Kolossos Rhodes",
    "away": "Aris Bsa"
   },
@@ -172,7 +172,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-12 17:00",
-   "status": "Scheduled",
+   "status": "Q2",
    "home": "ASP Promitheas Patras",
    "away": "Mykonos"
   },
@@ -180,7 +180,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-12 17:30",
-   "status": "Scheduled",
+   "status": "Q1",
    "home": "As Karditsas",
    "away": "Maroussi Honda"
   },
@@ -188,7 +188,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-12 17:30",
-   "status": "Scheduled",
+   "status": "Q1",
    "home": "Peristeri",
    "away": "AEK"
   },
