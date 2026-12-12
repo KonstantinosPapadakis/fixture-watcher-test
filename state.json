@@ -60,7 +60,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-12 19:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Maccabi Tel Aviv",
    "away": "Hapoel Jerusalem"
   },
@@ -68,7 +68,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-12 18:30",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "Levadiakos",
    "away": "Asteras Tripolis"
   },
