@@ -84,7 +84,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-13 16:00",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "HNK Hajduk Split",
    "away": "HNK Rijeka"
   },
@@ -92,7 +92,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-13 17:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Atromitos Athinon",
    "away": "Olympiacos"
   },
@@ -204,7 +204,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-13 16:00",
-   "status": "Scheduled",
+   "status": "Q4",
    "home": "Panathinaikos",
    "away": "Iraklis"
   },
@@ -212,7 +212,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-13 17:00",
-   "status": "Scheduled",
+   "status": "Q2",
    "home": "Vikos",
    "away": "Lefkadas"
   },
