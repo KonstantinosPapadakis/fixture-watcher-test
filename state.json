@@ -100,7 +100,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-13 19:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "NK Osijek",
    "away": "NK Varaždin"
   },
@@ -108,7 +108,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-13 19:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "AEK Athens",
    "away": "Volos NFC"
   },
@@ -116,7 +116,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-13 19:30",
-   "status": "Halftime",
+   "status": "Just Ended",
    "home": "PAOK",
    "away": "Panathinaikos"
   },
