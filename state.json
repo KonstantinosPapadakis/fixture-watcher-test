@@ -463,6 +463,62 @@
    "status": "Scheduled",
    "home": "Olympiacos",
    "away": "AEK Athens"
+  },
+  "basketball:4861555": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-27 13:00",
+   "status": "Scheduled",
+   "home": "Olympiacos",
+   "away": "Mykonos"
+  },
+  "basketball:4861556": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-27 13:00",
+   "status": "Scheduled",
+   "home": "Peristeri",
+   "away": "Aris Bsa"
+  },
+  "basketball:4861557": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-27 17:00",
+   "status": "Scheduled",
+   "home": "Maroussi Honda",
+   "away": "Kolossos Rhodes"
+  },
+  "basketball:4866162": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-27 17:00",
+   "status": "Scheduled",
+   "home": "Iraklis",
+   "away": "Vikos"
+  },
+  "basketball:4866163": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-27 17:00",
+   "status": "Scheduled",
+   "home": "As Karditsas",
+   "away": "Lefkadas"
+  },
+  "basketball:4861558": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-27 17:30",
+   "status": "Scheduled",
+   "home": "PAOK",
+   "away": "Panathinaikos"
+  },
+  "basketball:4861559": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2026-12-27 19:30",
+   "status": "Scheduled",
+   "home": "ASP Promitheas Patras",
+   "away": "AEK"
   }
  },
  "errors": {}
