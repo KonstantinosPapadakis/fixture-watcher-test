@@ -132,7 +132,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-14 20:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Hapoel Haifa",
    "away": "Hapoel Beer Sheva"
   },
@@ -140,7 +140,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-14 20:30",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Beitar Jerusalem",
    "away": "Hapoel Tel Aviv"
   },
