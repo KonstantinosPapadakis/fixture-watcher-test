@@ -116,7 +116,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-14 19:00",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "NK Lokomotiva Zagreb",
    "away": "Dinamo Zagreb"
   },
@@ -124,7 +124,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-14 19:00",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "Kifisia",
    "away": "OFI Crete"
   },
@@ -132,7 +132,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-14 20:00",
-   "status": "Halftime",
+   "status": "2nd Half",
    "home": "Hapoel Haifa",
    "away": "Hapoel Beer Sheva"
   },
@@ -140,7 +140,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-14 20:30",
-   "status": "1st Half",
+   "status": "2nd Half",
    "home": "Beitar Jerusalem",
    "away": "Hapoel Tel Aviv"
   },
