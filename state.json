@@ -1,29 +1,5 @@
 {
  "matches": {
-  "football:4739266": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-12 18:00",
-   "status": "Ended",
-   "home": "Kiryat Shmona",
-   "away": "Maccabi Petah Tikva"
-  },
-  "football:4739264": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-12 19:00",
-   "status": "Ended",
-   "home": "Maccabi Tel Aviv",
-   "away": "Hapoel Jerusalem"
-  },
-  "football:4776036": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-12 18:30",
-   "status": "Ended",
-   "home": "Levadiakos",
-   "away": "Asteras Tripolis"
-  },
   "football:4732274": {
    "league": 158,
    "sport": "football",
