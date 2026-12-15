@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4739261": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-12 15:00",
-   "status": "Ended",
-   "home": "Bnei Sakhnin",
-   "away": "Maccabi Netanya"
-  },
-  "football:4732271": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-12 16:00",
-   "status": "Ended",
-   "home": "HNK Gorica",
-   "away": "Istra 1961"
-  },
   "football:4776038": {
    "league": 84,
    "sport": "football",
@@ -143,14 +127,6 @@
    "status": "Scheduled",
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
-  },
-  "basketball:4861540": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-12 16:00",
-   "status": "Final",
-   "home": "Kolossos Rhodes",
-   "away": "Aris Bsa"
   },
   "basketball:4861537": {
    "league": 85,
