@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4776038": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-12 17:00",
-   "status": "Ended",
-   "home": "Kalamata",
-   "away": "Panetolikos"
-  },
-  "football:4739263": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-12 17:30",
-   "status": "Ended",
-   "home": "Hapoel Ramat Gan",
-   "away": "Maccabi Haifa"
-  },
   "football:4739266": {
    "league": 42,
    "sport": "football",
@@ -39,14 +23,6 @@
    "status": "Ended",
    "home": "Levadiakos",
    "away": "Asteras Tripolis"
-  },
-  "football:4776034": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-12 17:30",
-   "status": "Ended",
-   "home": "Iraklis",
-   "away": "Aris Salonica"
   },
   "football:4732274": {
    "league": 158,
@@ -127,30 +103,6 @@
    "status": "Scheduled",
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
-  },
-  "basketball:4861537": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-12 17:00",
-   "status": "Final",
-   "home": "ASP Promitheas Patras",
-   "away": "Mykonos"
-  },
-  "basketball:4861538": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-12 17:30",
-   "status": "Final",
-   "home": "As Karditsas",
-   "away": "Maroussi Honda"
-  },
-  "basketball:4861539": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-12 17:30",
-   "status": "Final",
-   "home": "Peristeri",
-   "away": "AEK"
   },
   "basketball:4861541": {
    "league": 85,
