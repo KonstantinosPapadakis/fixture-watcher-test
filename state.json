@@ -511,6 +511,38 @@
    "status": "Scheduled",
    "home": "ASP Promitheas Patras",
    "away": "AEK"
+  },
+  "football:4739251": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-29 19:30",
+   "status": "Scheduled",
+   "home": "Kiryat Shmona",
+   "away": "Hapoel Jerusalem"
+  },
+  "football:4739252": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-29 19:30",
+   "status": "Scheduled",
+   "home": "Ironi Tiberias",
+   "away": "Maccabi Petah Tikva"
+  },
+  "football:4739250": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-29 19:45",
+   "status": "Scheduled",
+   "home": "Hapoel Petah Tikva",
+   "away": "Maccabi Haifa"
+  },
+  "football:4739246": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-29 20:00",
+   "status": "Scheduled",
+   "home": "Beitar Jerusalem",
+   "away": "Bnei Sakhnin"
   }
  },
  "errors": {}
