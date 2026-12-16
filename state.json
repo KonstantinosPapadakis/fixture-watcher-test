@@ -439,6 +439,30 @@
    "status": "Scheduled",
    "home": "Beitar Jerusalem",
    "away": "Bnei Sakhnin"
+  },
+  "football:4739248": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-30 19:45",
+   "status": "Scheduled",
+   "home": "Hapoel Haifa",
+   "away": "Maccabi Netanya"
+  },
+  "football:4739247": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-30 20:00",
+   "status": "Scheduled",
+   "home": "Hapoel Ramat Gan",
+   "away": "Hapoel Tel Aviv"
+  },
+  "football:4739249": {
+   "league": 42,
+   "sport": "football",
+   "date": "2026-12-30 20:30",
+   "status": "Scheduled",
+   "home": "Maccabi Tel Aviv",
+   "away": "Hapoel Beer Sheva"
   }
  },
  "errors": {}
