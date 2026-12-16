@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4732272": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-13 19:00",
-   "status": "Ended",
-   "home": "NK Osijek",
-   "away": "NK Varaždin"
-  },
-  "football:4776040": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-13 19:00",
-   "status": "Ended",
-   "home": "AEK Athens",
-   "away": "Volos NFC"
-  },
   "football:4776035": {
    "league": 84,
    "sport": "football",
@@ -60,7 +44,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-16 19:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
   },
