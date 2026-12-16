@@ -1,13 +1,5 @@
 {
  "matches": {
-  "football:4776035": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-13 19:30",
-   "status": "Ended",
-   "home": "PAOK",
-   "away": "Panathinaikos"
-  },
   "football:4732273": {
    "league": 158,
    "sport": "football",
@@ -44,7 +36,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-16 19:00",
-   "status": "1st Half",
+   "status": "2nd Half",
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
   },
