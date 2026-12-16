@@ -1,21 +1,5 @@
 {
  "matches": {
-  "football:4732274": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-13 16:00",
-   "status": "Ended",
-   "home": "HNK Hajduk Split",
-   "away": "HNK Rijeka"
-  },
-  "football:4776039": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-13 17:00",
-   "status": "Ended",
-   "home": "Atromitos Athinon",
-   "away": "Olympiacos"
-  },
   "football:4732272": {
    "league": 158,
    "sport": "football",
@@ -79,22 +63,6 @@
    "status": "Scheduled",
    "home": "Atromitos Athinon",
    "away": "AEK Athens"
-  },
-  "basketball:4861542": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-13 16:00",
-   "status": "Final",
-   "home": "Panathinaikos",
-   "away": "Iraklis"
-  },
-  "basketball:4866159": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-13 17:00",
-   "status": "Final",
-   "home": "Vikos",
-   "away": "Lefkadas"
   },
   "football:4739254": {
    "league": 42,
