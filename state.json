@@ -367,6 +367,46 @@
    "status": "Scheduled",
    "home": "Maccabi Tel Aviv",
    "away": "Hapoel Beer Sheva"
+  },
+  "football:4739240": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-02 15:00",
+   "status": "Scheduled",
+   "home": "Maccabi Haifa",
+   "away": "Kiryat Shmona"
+  },
+  "football:4739243": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-02 17:30",
+   "status": "Scheduled",
+   "home": "Maccabi Netanya",
+   "away": "Hapoel Ramat Gan"
+  },
+  "football:4739239": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-02 18:00",
+   "status": "Scheduled",
+   "home": "Hapoel Jerusalem",
+   "away": "Ironi Tiberias"
+  },
+  "football:4739244": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-02 18:00",
+   "status": "Scheduled",
+   "home": "Bnei Sakhnin",
+   "away": "Hapoel Haifa"
+  },
+  "football:4739245": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-02 19:30",
+   "status": "Scheduled",
+   "home": "Maccabi Petah Tikva",
+   "away": "Beitar Jerusalem"
   }
  },
  "errors": {}
