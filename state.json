@@ -68,7 +68,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-19 19:00",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "HNK Rijeka",
    "away": "NK Slaven Belupo"
   },
@@ -76,7 +76,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 19:30",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Maccabi Netanya",
    "away": "Beitar Jerusalem"
   },
@@ -84,7 +84,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-19 19:30",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Asteras Tripolis",
    "away": "PAOK"
   },
@@ -92,7 +92,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-19 20:00",
-   "status": "Halftime",
+   "status": "Ended",
    "home": "Kifisia",
    "away": "Atromitos Athinon"
   },
