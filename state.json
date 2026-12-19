@@ -36,7 +36,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 15:00",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Hapoel Tel Aviv",
    "away": "Hapoel Haifa"
   },
@@ -44,7 +44,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-19 16:00",
-   "status": "Halftime",
+   "status": "Ended",
    "home": "NK Varaždin",
    "away": "NK Lokomotiva Zagreb"
   },
@@ -52,7 +52,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-19 17:00",
-   "status": "Scheduled",
+   "status": "Just Ended",
    "home": "Volos NFC",
    "away": "Levadiakos"
   },
@@ -60,7 +60,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 18:00",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "Ironi Tiberias",
    "away": "Kiryat Shmona"
   },
@@ -68,7 +68,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 18:00",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "Maccabi Petah Tikva",
    "away": "Bnei Sakhnin"
   },
@@ -108,7 +108,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-19 15:00",
-   "status": "Just Ended",
+   "status": "Final",
    "home": "Aris Bsa",
    "away": "ASP Promitheas Patras"
   },
@@ -116,7 +116,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-19 16:00",
-   "status": "Q2",
+   "status": "Final/OT",
    "home": "Iraklis",
    "away": "Kolossos Rhodes"
   },
@@ -124,7 +124,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-19 16:00",
-   "status": "Q2",
+   "status": "Final",
    "home": "Mykonos",
    "away": "As Karditsas"
   },
@@ -132,7 +132,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-19 16:00",
-   "status": "Q2",
+   "status": "Final",
    "home": "Vikos",
    "away": "Peristeri"
   },
@@ -140,7 +140,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-19 17:30",
-   "status": "Scheduled",
+   "status": "Q3",
    "home": "Maroussi Honda",
    "away": "PAOK"
   },
