@@ -28,7 +28,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-19 13:30",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "NK Rudes",
    "away": "HNK Gorica"
   },
@@ -36,7 +36,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 15:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Hapoel Tel Aviv",
    "away": "Hapoel Haifa"
   },
@@ -108,7 +108,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-19 15:00",
-   "status": "Scheduled",
+   "status": "Q1",
    "home": "Aris Bsa",
    "away": "ASP Promitheas Patras"
   },
