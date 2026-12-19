@@ -1,13 +1,5 @@
 {
  "matches": {
-  "football:4776089": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-16 19:00",
-   "status": "Ended",
-   "home": "Atromitos Athinon",
-   "away": "AEK Athens"
-  },
   "football:4739254": {
    "league": 42,
    "sport": "football",
@@ -52,7 +44,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-19 17:00",
-   "status": "Just Ended",
+   "status": "Ended",
    "home": "Volos NFC",
    "away": "Levadiakos"
   },
@@ -60,7 +52,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 18:00",
-   "status": "Halftime",
+   "status": "Just Ended",
    "home": "Ironi Tiberias",
    "away": "Kiryat Shmona"
   },
@@ -68,7 +60,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 18:00",
-   "status": "Halftime",
+   "status": "Just Ended",
    "home": "Maccabi Petah Tikva",
    "away": "Bnei Sakhnin"
   },
@@ -76,7 +68,7 @@
    "league": 158,
    "sport": "football",
    "date": "2026-12-19 19:00",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "HNK Rijeka",
    "away": "NK Slaven Belupo"
   },
@@ -84,7 +76,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-19 19:30",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Maccabi Netanya",
    "away": "Beitar Jerusalem"
   },
@@ -92,7 +84,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-19 19:30",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Asteras Tripolis",
    "away": "PAOK"
   },
@@ -100,7 +92,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-19 20:00",
-   "status": "Scheduled",
+   "status": "1st Half",
    "home": "Kifisia",
    "away": "Atromitos Athinon"
   },
@@ -140,7 +132,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-19 17:30",
-   "status": "Q3",
+   "status": "Final",
    "home": "Maroussi Honda",
    "away": "PAOK"
   },
