@@ -172,7 +172,7 @@
    "league": 84,
    "sport": "football",
    "date": "2026-12-20 19:30",
-   "status": "2nd Half",
+   "status": "Ended",
    "home": "Aris Salonica",
    "away": "AEK Athens"
   },
@@ -180,7 +180,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-20 20:15",
-   "status": "Halftime",
+   "status": "Ended",
    "home": "Hapoel Beer Sheva",
    "away": "Hapoel Ramat Gan"
   },
@@ -196,7 +196,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-20 20:00",
-   "status": "Q3",
+   "status": "Final",
    "home": "Lefkadas",
    "away": "Panathinaikos"
   },
