@@ -463,6 +463,14 @@
    "status": "Scheduled",
    "home": "Panathinaikos",
    "away": "Olympiacos"
+  },
+  "football:4739241": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-04 20:30",
+   "status": "Scheduled",
+   "home": "Hapoel Tel Aviv",
+   "away": "Maccabi Tel Aviv"
   }
  },
  "errors": {}
