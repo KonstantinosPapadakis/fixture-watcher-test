@@ -1,13 +1,5 @@
 {
  "matches": {
-  "football:4732269": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-18 19:00",
-   "status": "Ended",
-   "home": "Istra 1961",
-   "away": "NK Osijek"
-  },
   "football:4732270": {
    "league": 158,
    "sport": "football",
