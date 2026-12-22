@@ -1,37 +1,5 @@
 {
  "matches": {
-  "football:4732270": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-19 13:30",
-   "status": "Ended",
-   "home": "NK Rudes",
-   "away": "HNK Gorica"
-  },
-  "football:4739257": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-19 15:00",
-   "status": "Ended",
-   "home": "Hapoel Tel Aviv",
-   "away": "Hapoel Haifa"
-  },
-  "football:4732267": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-19 16:00",
-   "status": "Ended",
-   "home": "NK Varaždin",
-   "away": "NK Lokomotiva Zagreb"
-  },
-  "football:4776031": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-19 17:00",
-   "status": "Ended",
-   "home": "Volos NFC",
-   "away": "Levadiakos"
-  },
   "football:4739253": {
    "league": 42,
    "sport": "football",
@@ -79,46 +47,6 @@
    "status": "Ended",
    "home": "Kifisia",
    "away": "Atromitos Athinon"
-  },
-  "basketball:4861547": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-19 15:00",
-   "status": "Final",
-   "home": "Aris Bsa",
-   "away": "ASP Promitheas Patras"
-  },
-  "basketball:4861549": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-19 16:00",
-   "status": "Final/OT",
-   "home": "Iraklis",
-   "away": "Kolossos Rhodes"
-  },
-  "basketball:4861550": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-19 16:00",
-   "status": "Final",
-   "home": "Mykonos",
-   "away": "As Karditsas"
-  },
-  "basketball:4866160": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-19 16:00",
-   "status": "Final",
-   "home": "Vikos",
-   "away": "Peristeri"
-  },
-  "basketball:4861548": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-19 17:30",
-   "status": "Final",
-   "home": "Maroussi Honda",
-   "away": "PAOK"
   },
   "football:4732266": {
    "league": 158,
