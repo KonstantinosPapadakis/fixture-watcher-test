@@ -1,53 +1,5 @@
 {
  "matches": {
-  "football:4739253": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-19 18:00",
-   "status": "Ended",
-   "home": "Ironi Tiberias",
-   "away": "Kiryat Shmona"
-  },
-  "football:4739259": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-19 18:00",
-   "status": "Ended",
-   "home": "Maccabi Petah Tikva",
-   "away": "Bnei Sakhnin"
-  },
-  "football:4732268": {
-   "league": 158,
-   "sport": "football",
-   "date": "2026-12-19 19:00",
-   "status": "Ended",
-   "home": "HNK Rijeka",
-   "away": "NK Slaven Belupo"
-  },
-  "football:4739258": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-19 19:30",
-   "status": "Ended",
-   "home": "Maccabi Netanya",
-   "away": "Beitar Jerusalem"
-  },
-  "football:4776033": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-19 19:30",
-   "status": "Ended",
-   "home": "Asteras Tripolis",
-   "away": "PAOK"
-  },
-  "football:4776030": {
-   "league": 84,
-   "sport": "football",
-   "date": "2026-12-19 20:00",
-   "status": "Ended",
-   "home": "Kifisia",
-   "away": "Atromitos Athinon"
-  },
   "football:4732266": {
    "league": 158,
    "sport": "football",
