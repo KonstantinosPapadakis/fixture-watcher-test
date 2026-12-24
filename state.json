@@ -1,13 +1,5 @@
 {
  "matches": {
-  "football:4739255": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-21 20:30",
-   "status": "Ended",
-   "home": "Maccabi Haifa",
-   "away": "Maccabi Tel Aviv"
-  },
   "football:4905097": {
    "league": 87,
    "sport": "football",
