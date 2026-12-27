@@ -20,7 +20,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-27 17:00",
-   "status": "Q4",
+   "status": "Final",
    "home": "Maroussi Honda",
    "away": "Kolossos Rhodes"
   },
@@ -28,7 +28,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-27 17:00",
-   "status": "Q4",
+   "status": "Final",
    "home": "Iraklis",
    "away": "Vikos"
   },
@@ -36,7 +36,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-27 17:00",
-   "status": "Just Ended",
+   "status": "Final",
    "home": "As Karditsas",
    "away": "Lefkadas"
   },
@@ -44,7 +44,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-27 17:30",
-   "status": "Q3",
+   "status": "Final",
    "home": "PAOK",
    "away": "Panathinaikos"
   },
@@ -52,7 +52,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-27 19:30",
-   "status": "Scheduled",
+   "status": "Final",
    "home": "ASP Promitheas Patras",
    "away": "AEK"
   },
