@@ -4,7 +4,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-27 13:00",
-   "status": "Scheduled",
+   "status": "Q3",
    "home": "Olympiacos",
    "away": "Mykonos"
   },
@@ -12,7 +12,7 @@
    "league": 85,
    "sport": "basketball",
    "date": "2026-12-27 13:00",
-   "status": "Scheduled",
+   "status": "Halftime",
    "home": "Peristeri",
    "away": "Aris Bsa"
   },
@@ -351,6 +351,46 @@
    "status": "Scheduled",
    "home": "Aris Bsa",
    "away": "As Karditsas"
+  },
+  "football:4776026": {
+   "league": 84,
+   "sport": "football",
+   "date": "2027-01-10 17:00",
+   "status": "Scheduled",
+   "home": "Asteras Tripolis",
+   "away": "Panathinaikos"
+  },
+  "football:4776021": {
+   "league": 84,
+   "sport": "football",
+   "date": "2027-01-10 19:30",
+   "status": "Scheduled",
+   "home": "Panetolikos",
+   "away": "Kifisia"
+  },
+  "football:4776024": {
+   "league": 84,
+   "sport": "football",
+   "date": "2027-01-10 19:30",
+   "status": "Scheduled",
+   "home": "Aris Salonica",
+   "away": "PAOK"
+  },
+  "basketball:4866168": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2027-01-10 13:00",
+   "status": "Scheduled",
+   "home": "Olympiacos",
+   "away": "Vikos"
+  },
+  "basketball:4861574": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2027-01-10 15:00",
+   "status": "Scheduled",
+   "home": "Maroussi Honda",
+   "away": "Panathinaikos"
   }
  },
  "errors": {}
