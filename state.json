@@ -60,7 +60,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-29 19:30",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Kiryat Shmona",
    "away": "Hapoel Jerusalem"
   },
@@ -68,7 +68,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-29 19:30",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Ironi Tiberias",
    "away": "Maccabi Petah Tikva"
   },
@@ -76,7 +76,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-29 19:45",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Hapoel Petah Tikva",
    "away": "Maccabi Haifa"
   },
@@ -84,7 +84,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-29 20:00",
-   "status": "Scheduled",
+   "status": "Ended",
    "home": "Beitar Jerusalem",
    "away": "Bnei Sakhnin"
   },
