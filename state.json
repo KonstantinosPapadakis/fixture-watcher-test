@@ -383,6 +383,38 @@
    "status": "Scheduled",
    "home": "Maroussi Honda",
    "away": "Panathinaikos"
+  },
+  "football:4739242": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-03 20:15",
+   "status": "Scheduled",
+   "home": "Hapoel Beer Sheva",
+   "away": "Hapoel Petah Tikva"
+  },
+  "football:4930990": {
+   "league": 87,
+   "sport": "football",
+   "date": "2027-01-13 17:30",
+   "status": "Scheduled",
+   "home": "AEK Athens",
+   "away": "Aris Salonica"
+  },
+  "football:4930989": {
+   "league": 87,
+   "sport": "football",
+   "date": "2027-01-13 18:30",
+   "status": "Scheduled",
+   "home": "Olympiacos",
+   "away": "Kalamata"
+  },
+  "football:4930988": {
+   "league": 87,
+   "sport": "football",
+   "date": "2027-01-13 20:30",
+   "status": "Scheduled",
+   "home": "Panathinaikos",
+   "away": "PAOK"
   }
  },
  "errors": {}
