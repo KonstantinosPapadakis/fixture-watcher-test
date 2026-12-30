@@ -359,6 +359,14 @@
    "status": "Scheduled",
    "home": "Panathinaikos",
    "away": "PAOK"
+  },
+  "football:4930987": {
+   "league": 87,
+   "sport": "football",
+   "date": "2027-01-14 17:00",
+   "status": "Scheduled",
+   "home": "Atromitos Athinon",
+   "away": "Asteras Tripolis"
   }
  },
  "errors": {}
