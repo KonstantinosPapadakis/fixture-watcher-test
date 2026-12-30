@@ -1,45 +1,5 @@
 {
  "matches": {
-  "basketball:4861557": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-27 17:00",
-   "status": "Final",
-   "home": "Maroussi Honda",
-   "away": "Kolossos Rhodes"
-  },
-  "basketball:4866162": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-27 17:00",
-   "status": "Final",
-   "home": "Iraklis",
-   "away": "Vikos"
-  },
-  "basketball:4866163": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-27 17:00",
-   "status": "Final",
-   "home": "As Karditsas",
-   "away": "Lefkadas"
-  },
-  "basketball:4861558": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-27 17:30",
-   "status": "Final",
-   "home": "PAOK",
-   "away": "Panathinaikos"
-  },
-  "basketball:4861559": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-27 19:30",
-   "status": "Final",
-   "home": "ASP Promitheas Patras",
-   "away": "AEK"
-  },
   "football:4739251": {
    "league": 42,
    "sport": "football",
@@ -76,7 +36,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-30 19:45",
-   "status": "Scheduled",
+   "status": "Just Ended",
    "home": "Hapoel Haifa",
    "away": "Maccabi Netanya"
   },
@@ -84,7 +44,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-30 20:00",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "Hapoel Ramat Gan",
    "away": "Hapoel Tel Aviv"
   },
@@ -92,7 +52,7 @@
    "league": 42,
    "sport": "football",
    "date": "2026-12-30 20:30",
-   "status": "Scheduled",
+   "status": "2nd Half",
    "home": "Maccabi Tel Aviv",
    "away": "Hapoel Beer Sheva"
   },
