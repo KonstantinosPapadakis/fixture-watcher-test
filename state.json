@@ -1,21 +1,5 @@
 {
  "matches": {
-  "basketball:4861555": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-27 13:00",
-   "status": "Final",
-   "home": "Olympiacos",
-   "away": "Mykonos"
-  },
-  "basketball:4861556": {
-   "league": 85,
-   "sport": "basketball",
-   "date": "2026-12-27 13:00",
-   "status": "Final",
-   "home": "Peristeri",
-   "away": "Aris Bsa"
-  },
   "basketball:4861557": {
    "league": 85,
    "sport": "basketball",
