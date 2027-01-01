@@ -1,37 +1,5 @@
 {
  "matches": {
-  "football:4739251": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-29 19:30",
-   "status": "Ended",
-   "home": "Kiryat Shmona",
-   "away": "Hapoel Jerusalem"
-  },
-  "football:4739252": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-29 19:30",
-   "status": "Ended",
-   "home": "Ironi Tiberias",
-   "away": "Maccabi Petah Tikva"
-  },
-  "football:4739250": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-29 19:45",
-   "status": "Ended",
-   "home": "Hapoel Petah Tikva",
-   "away": "Maccabi Haifa"
-  },
-  "football:4739246": {
-   "league": 42,
-   "sport": "football",
-   "date": "2026-12-29 20:00",
-   "status": "Ended",
-   "home": "Beitar Jerusalem",
-   "away": "Bnei Sakhnin"
-  },
   "football:4739248": {
    "league": 42,
    "sport": "football",
@@ -339,7 +307,7 @@
   "football:4930990": {
    "league": 87,
    "sport": "football",
-   "date": "2027-01-13 17:30",
+   "date": "2027-01-13 18:30",
    "status": "Scheduled",
    "home": "AEK Athens",
    "away": "Aris Salonica"
@@ -367,6 +335,94 @@
    "status": "Scheduled",
    "home": "Atromitos Athinon",
    "away": "Asteras Tripolis"
+  },
+  "football:4739227": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-16 15:00",
+   "status": "Scheduled",
+   "home": "Hapoel Tel Aviv",
+   "away": "Kiryat Shmona"
+  },
+  "football:4776015": {
+   "league": 84,
+   "sport": "football",
+   "date": "2027-01-16 17:00",
+   "status": "Scheduled",
+   "home": "Levadiakos",
+   "away": "Iraklis"
+  },
+  "football:4739231": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-16 18:00",
+   "status": "Scheduled",
+   "home": "Maccabi Petah Tikva",
+   "away": "Hapoel Haifa"
+  },
+  "football:4739226": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-16 18:45",
+   "status": "Scheduled",
+   "home": "Hapoel Beer Sheva",
+   "away": "Ironi Tiberias"
+  },
+  "football:4739229": {
+   "league": 42,
+   "sport": "football",
+   "date": "2027-01-16 19:30",
+   "status": "Scheduled",
+   "home": "Bnei Sakhnin",
+   "away": "Maccabi Tel Aviv"
+  },
+  "football:4776019": {
+   "league": 84,
+   "sport": "football",
+   "date": "2027-01-16 19:30",
+   "status": "Scheduled",
+   "home": "AEK Athens",
+   "away": "Kalamata"
+  },
+  "basketball:4866169": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2027-01-16 15:00",
+   "status": "Scheduled",
+   "home": "Iraklis",
+   "away": "Lefkadas"
+  },
+  "basketball:4861580": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2027-01-16 16:00",
+   "status": "Scheduled",
+   "home": "Mykonos",
+   "away": "Maroussi Honda"
+  },
+  "basketball:4866170": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2027-01-16 16:00",
+   "status": "Scheduled",
+   "home": "Vikos",
+   "away": "Aris Bsa"
+  },
+  "basketball:4861579": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2027-01-16 17:00",
+   "status": "Scheduled",
+   "home": "AEK",
+   "away": "PAOK"
+  },
+  "basketball:4861581": {
+   "league": 85,
+   "sport": "basketball",
+   "date": "2027-01-16 17:00",
+   "status": "Scheduled",
+   "home": "As Karditsas",
+   "away": "Peristeri"
   }
  },
  "errors": {}
