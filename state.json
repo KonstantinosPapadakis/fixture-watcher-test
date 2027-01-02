@@ -124,7 +124,7 @@
    "league": 42,
    "sport": "football",
    "date": "2027-01-04 20:30",
-   "status": "Scheduled",
+   "status": "Postponed",
    "home": "Hapoel Tel Aviv",
    "away": "Maccabi Tel Aviv"
   },
@@ -300,7 +300,7 @@
    "league": 42,
    "sport": "football",
    "date": "2027-01-03 20:15",
-   "status": "Scheduled",
+   "status": "Postponed",
    "home": "Hapoel Beer Sheva",
    "away": "Hapoel Petah Tikva"
   },
